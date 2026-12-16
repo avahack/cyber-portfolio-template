@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Writing & Community - Your Name (yourhandle)</title>
+  <meta name="description" content="Security write-ups, lab notes, talks, and community contributions.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      document.documentElement.setAttribute("data-theme", saved || "dark");
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark">>_</span>yourhandle</a>
+      <div class="nav-wrap">
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="../research/index.html">Research</a>
+          <a href="../projects/index.html">Projects</a>
+          <a href="../experience/index.html">Experience</a>
+          <a href="index.html" aria-current="page">Writing</a>
+          <a href="../certifications/index.html">Certifications</a>
+          <a href="../contact/index.html">Contact</a>
+        </nav>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">
+          <span id="theme-label">Light</span>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <header class="page-header">
+      <p class="hero-kicker">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>blog.example.com</span>
+        <span class="sep">/</span>
+        <span>Write-ups &amp; Community</span>
+      </p>
+      <h1>Writing &amp; Community</h1>
+      <p class="page-lead">
+        Technical walkthroughs on LLM vulnerability testing, penetration testing lab notes, and security talks.
+      </p>
+    </header>
+
+    <section class="section">
+      <div class="section-head">
+        <h2><span class="section-num">01</span>Articles (@yourhandle)</h2>
+        <a class="section-more" href="https://medium.com/@yourhandle" target="_blank" rel="noopener noreferrer">Follow blog →</a>
+      </div>
+      <ul class="writing-list">
+        <li>
+          <a class="writing-title" href="https://medium.com/@yourhandle" target="_blank" rel="noopener noreferrer">Prompt Injection Testing Walkthrough</a>
+          <span class="writing-tag">AI / LLM Security</span>
+        </li>
+        <li>
+          <a class="writing-title" href="https://medium.com/@yourhandle" target="_blank" rel="noopener noreferrer">Evaluating OWASP Top 10 for LLM Applications</a>
+          <span class="writing-tag">OWASP LLM Top 10</span>
+        </li>
+        <li>
+          <a class="writing-title" href="https://medium.com/@yourhandle" target="_blank" rel="noopener noreferrer">Vulnerable Machine Walkthroughs</a>
+          <span class="writing-tag">Offensive Security</span>
+        </li>
+        <li>
+          <a class="writing-title" href="https://medium.com/@yourhandle" target="_blank" rel="noopener noreferrer">Home Lab Firewall &amp; Network Isolation Notes</a>
+          <span class="writing-tag">Lab Setup</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2><span class="section-num">02</span>Talks, Podcast &amp; Labs</h2>
+      </div>
+      <ul class="writing-list">
+        <li>
+          <span class="writing-title">Security Podcast Guest Appearance - Career &amp; Offensive Testing</span>
+          <span class="writing-tag">Podcast</span>
+        </li>
+        <li>
+          <span class="writing-title">Custom Vulnerable Machines &amp; CTF Authoring - Training Labs</span>
+          <span class="writing-tag">CTF / Education</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Your Name (yourhandle) · Phone available upon request</span>
+    <div class="footer-links">
+      <a class="js-copy-email" href="mailto:you@example.com" data-email="you@example.com">Email</a>
+      <a href="https://github.com/yourhandle" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/yourhandle/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://medium.com/@yourhandle" target="_blank" rel="noopener noreferrer">Medium</a>
+    </div>
+    <p class="footer-credit">Template by <a href="https://avahack.github.io/" target="_blank" rel="noopener noreferrer">Bhanuprathap Reddy</a></p>
+  </footer>
+
+  <button class="back-to-top no-print" id="back-to-top" type="button" aria-label="Back to top">
+    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+    </svg>
+  </button>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
